@@ -1,0 +1,9 @@
+*.tfvars
+terra-key-ec2
+terra-key-ec2.pub
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+.env
+liquibase.properties
